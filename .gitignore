@@ -1,0 +1,27 @@
+# Evidence contents are intentionally not tracked
+evidence/*
+!evidence/**/
+!evidence/**/.gitkeep
+*.evtx
+*.hve
+*.dat
+*.mem
+*.raw
+*.dd
+*.E01
+*.zip
+*.7z
+*.pfx
+*.p12
+*.key
+.env
+secrets.*
+private/
+working-copy/
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.DS_Store
+Thumbs.db
+.vscode/

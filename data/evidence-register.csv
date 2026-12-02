@@ -1,0 +1,6 @@
+evidence_id,description,source_system,collection_method,acquired_utc,original_path_or_reference,sha256,working_copy_location,notes
+E-001,Synthetic event records,Training dataset,Generated for training,,data/sample-events.csv,,,Fictional; not collected from a real endpoint.
+E-002,Synthetic SetupAPI USB observation,Training dataset,Generated for training,,Synthetic reference only,,,No real device identifier.
+E-003,Synthetic USBSTOR and MountedDevices observations,Training dataset,Generated for training,,Synthetic reference only,,,No real registry hive.
+E-004,Synthetic Prefetch observation,Training dataset,Generated for training,,Synthetic reference only,,,No real Prefetch file.
+E-005,Synthetic file metadata and RecentDocs observations,Training dataset,Generated for training,,Synthetic reference only,,,No real user files.

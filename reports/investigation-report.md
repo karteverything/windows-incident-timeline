@@ -2,8 +2,9 @@
 
 **Case:** Windows Incident Timeline Reconstruction  
 **System:** Synthetic Windows 10 workstation  
-**Date examined:** 18 November 2026  
+**Date examined:** 02 December 2026  
 **Report status:** Preliminary
+**Tools Used:** VS Code, Powershell, Python, Git
 
 ## 1. Authentication Activity
 
